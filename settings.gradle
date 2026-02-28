@@ -1,0 +1,2 @@
+include ':wechat-sdk-android-without-mta-6.6.5'
+include ':app', 'library', ':libraryweek'
